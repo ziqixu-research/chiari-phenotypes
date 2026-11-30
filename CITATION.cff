@@ -1,0 +1,79 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "chiari-phenotypes: data-driven and clinician-guided phenotyping of Chiari-1 malformation with syringomyelia"
+authors:
+  - family-names: Xu
+    given-names: Ziqi
+repository-code: "https://github.com/ziqixu-research/chiari-phenotypes"
+license: MIT
+version: 0.1.0
+preferred-citation:
+  type: article
+  title: "Using Artificial Intelligence to Identify Three Presenting Phenotypes of Chiari Type-1 Malformation and Syringomyelia"
+  authors:
+    - family-names: Gupta
+      given-names: Vivek Prakash
+    - family-names: Xu
+      given-names: Ziqi
+    - family-names: Greenberg
+      given-names: Jacob K.
+    - family-names: Strahle
+      given-names: Jennifer Mae
+    - family-names: Haller
+      given-names: Gabriel
+    - family-names: Meehan
+      given-names: Thanda
+    - family-names: Roberts
+      given-names: Ashley
+    - family-names: Limbrick
+      given-names: David D.
+    - family-names: Lu
+      given-names: Chenyang
+  journal: "Neurosurgery"
+  volume: 96
+  issue: 6
+  start: 1341
+  end: 1352
+  year: 2025
+  doi: "10.1227/neu.0000000000003249"
+  notes: "Gupta and Xu contributed equally (co-first authors)."
+references:
+  - type: conference-paper
+    title: "Laplacian Score for Feature Selection"
+    authors:
+      - family-names: He
+        given-names: Xiaofei
+      - family-names: Cai
+        given-names: Deng
+      - family-names: Niyogi
+        given-names: Partha
+    conference:
+      name: "Advances in Neural Information Processing Systems (NIPS)"
+    year: 2005
+  - type: article
+    title: "Feature Selection: A Data Perspective"
+    authors:
+      - family-names: Li
+        given-names: Jundong
+      - name: "et al."
+    journal: "ACM Computing Surveys"
+    volume: 50
+    issue: 6
+    year: 2017
+    repository-code: "https://github.com/jundongl/scikit-feature"
+  - type: software
+    title: "kmodes"
+    authors:
+      - family-names: de Vos
+        given-names: Nelis J.
+    repository-code: "https://github.com/nicodv/kmodes"
+    license: MIT
+  - type: article
+    title: "Extensions to the k-Means Algorithm for Clustering Large Data Sets with Categorical Values"
+    authors:
+      - family-names: Huang
+        given-names: Zhexue
+    journal: "Data Mining and Knowledge Discovery"
+    volume: 2
+    issue: 3
+    year: 1998

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chiari-phenotypes"
+version = "0.1.0"
+description = "Laplacian-score + clinician-guided feature selection and K-modes clustering of Chiari-1 malformation with syringomyelia (Neurosurgery 2025)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ziqi Xu" }]
+keywords = ["clustering", "k-modes", "laplacian score", "phenotyping", "Chiari malformation", "syringomyelia"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+    "numpy>=1.22",
+    "pandas>=1.4",
+    "scipy>=1.8",
+    "scikit-learn>=1.2",
+    "kmodes>=0.12",
+    "joblib>=1.1",
+]
+
+[project.optional-dependencies]
+examples = ["matplotlib>=3.5", "jupyter"]
+dev = ["pytest>=7", "matplotlib>=3.5", "nbconvert", "ipykernel"]
+
+[project.urls]
+Paper = "https://doi.org/10.1227/neu.0000000000003249"
+Homepage = "https://github.com/ziqixu-research/chiari-phenotypes"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
